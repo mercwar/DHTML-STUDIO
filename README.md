@@ -73,3 +73,9 @@ Open the **Public Sites** drawer at any time to explore what has been published:
 - **Want a portable copy?** Click **Download ZIP** to keep a local backup of all your files and `site.html`.
 
 > **Tip:** Keep your site path short and lowercase with hyphens (like `portfolio-demo` or `todo-widget`) for clean links and ZIP filenames.
+#
+
+<p align="left">
+  <b>Mercwar AI • Constellation Gateway Uplink • Cyborg Ecosystem</b><br/>
+  <sub>Copyright © Mercwar AI. All rights reserved.</sub>
+</p>
