@@ -8,8 +8,9 @@
   />
 </a>
 
+##### 💥 A shared public site directory, and one-click ZIP downloads.
+##### 📦 Create, edit, preview, publish, and export interactive web pages and mini-apps right in your browser—with a live preview pane
 
-Create, edit, preview, publish, and export interactive web pages and mini-apps right in your browser—with a live preview pane, a shared public site directory, and one-click ZIP downloads.
 
 <a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://cron.iblogger.org/DHTML-STUDIO">
   <img
