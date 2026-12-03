@@ -13,7 +13,7 @@ Create, edit, preview, publish, and export interactive web pages and mini-apps r
 
 <a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://cron.iblogger.org/DHTML-STUDIO">
   <img
-    src="dhtml2.png"
+    src="dhtml1.png"
     alt="DHTML-STUDIO"
     style="width: 100%; height: auto;"
   />
@@ -36,7 +36,7 @@ When you open DHTML Studio, you start with a ready-to-run sample project (`hello
 
 <a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://cron.iblogger.org/DHTML-STUDIO">
   <img
-    src="dhtml1.png"
+    src="ss.png"
     alt="DHTML-STUDIO"
     style="width: 100%; height: auto;"
   />
@@ -52,7 +52,7 @@ When you open DHTML Studio, you start with a ready-to-run sample project (`hello
 ## 3. Toolbar & Actions
 <a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://cron.iblogger.org/DHTML-STUDIO">
   <img
-    src="ss121.png"
+    src="dhtml2.png"
     alt="DHTML-STUDIO"
     style="width: 100%; height: auto;"
   />
