@@ -11,13 +11,13 @@
 
 Create, edit, preview, publish, and export interactive web pages and mini-apps right in your browser—with a live preview pane, a shared public site directory, and one-click ZIP downloads.
 
-## Table of Contents
-
-- [1. Getting Started](#1-getting-started)
-- [2. Managing Project Files](#2-managing-project-files)
-- [3. Toolbar & Actions](#3-toolbar--actions)
-- [4. Public Sites & Sharing](#4-public-sites--sharing)
-- [5. Quick Tips & Fixes](#5-quick-tips--fixes)
+<a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://cron.iblogger.org/DHTML-STUDIO">
+  <img
+    src="dhtml2.png"
+    alt="DHTML-STUDIO"
+    style="width: 100%; height: auto;"
+  />
+</a>
 
 ---
 
@@ -34,6 +34,14 @@ When you open DHTML Studio, you start with a ready-to-run sample project (`hello
 
 ## 2. Managing Project Files
 
+<a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://cron.iblogger.org/DHTML-STUDIO">
+  <img
+    src="dhtml1.png"
+    alt="DHTML-STUDIO"
+    style="width: 100%; height: auto;"
+  />
+</a>
+
 - **Browse & switch files:** Click any file in the left tree (for example, `index.html`, `styles/app.css`, `src/greet.js`, or `src/main.js`) to open it in the editor.
 - **Add a new file:** Type a path like `src/helper.js` or `styles/theme.css` into the file box and click **+ File**.
 - **Delete a file:** Select a file and click **Del** to remove it. At least one file always remains in the project.
@@ -42,6 +50,13 @@ When you open DHTML Studio, you start with a ready-to-run sample project (`hello
 ---
 
 ## 3. Toolbar & Actions
+<a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://cron.iblogger.org/DHTML-STUDIO">
+  <img
+    src="ss121.png"
+    alt="DHTML-STUDIO"
+    style="width: 100%; height: auto;"
+  />
+</a>
 
 | Button / Control | What It Does |
 | :--- | :--- |
