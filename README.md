@@ -36,7 +36,7 @@ When you open DHTML Studio, you start with a ready-to-run sample project (`hello
 
 <a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://cron.iblogger.org/DHTML-STUDIO">
   <img
-    src="ss.png"
+    src="ss121.png"
     alt="DHTML-STUDIO"
     style="width: 100%; height: auto;"
   />
