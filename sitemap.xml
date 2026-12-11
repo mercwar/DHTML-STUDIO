@@ -1,42 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/fire-site.sh</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/index.html</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/dhtml2.png</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/README.md</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/google77a4b19e8f99751c.html</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/.github/workflows/fire-site.yml</loc>
+    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/dhtml1.png</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/gateway.html</loc>
   </url>
   <url>
-    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/.gitmodules</loc>
+    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/dhtml2.png</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/LICENSE</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/_config.yml</loc>
   </url>
   <url>
-    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/ss121.png</loc>
+    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/index.html</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/sitemap.xml</loc>
   </url>
   <url>
-    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/dhtml1.png</loc>
+    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/.gitmodules</loc>
   </url>
   <url>
-    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/LICENSE</loc>
+    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/README.md</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/ss121.png</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/fire-site.sh</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/.github/workflows/fire-site.yml</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/DHTML-STUDIO/blob/main/google77a4b19e8f99751c.html</loc>
   </url>
 </urlset>
